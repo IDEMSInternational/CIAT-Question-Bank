@@ -129,3 +129,13 @@ STACK API check: PASSED after 1 attempt(s).
 Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, Authoring/Potential_response_trees.md, Authoring/Question_blocks/Static_blocks.md
 ```
 
+## Entry 8 — planner · review (2026-12-09T12:52:30)
+
+**Reference files fetched:**
+- (none)
+
+```text
+Review decision: REJECT (keep_draft=True, plan_changed=False)
+Feedback to Author: The teacher still sees a line break in the general feedback (worked solution) in Moodle. The text itself already has no <p> wrapper, so the break likely comes from how it is wrapped or its format. Try: set the general feedback format to moodle_auto_format with the Why text on a single line with no leading or trailing whitespace or newline, or wrap it in an inline <span>. Make sure the CDATA or text element has no whitespace or newline inside it. Keep everything else as is.
+```
+
