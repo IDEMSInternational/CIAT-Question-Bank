@@ -10,20 +10,17 @@
 </questiontext>
 <questionvariables>
 <text>ta0: [[1,false,"Reduces variability"],[2,true,"Captures real-world diversity"],[3,false,"Eliminates farmer involvement"]];
-ta1: random_permutation(ta0);
-ta: makelist([ta1[i][1],ta1[i][2],sconcat(["A","B","C"][i],". ",ta1[i][3])],i,1,3);
-ord: maplist(first,ta1);
-letter: ["A","B","C"][first(sublist_indices(maplist(second,ta1),lambda([x],is(x=true))))];</text>
+ta: random_permutation(ta0);</text>
 </questionvariables>
 <generalfeedback format="html">
-<text><![CDATA[<p>Correct answer: {@letter@}</p>
+<text><![CDATA[<p>Correct answer: Captures real-world diversity</p>
 <p>Why: Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</p>]]></text>
 </generalfeedback>
 <specificfeedback format="html">
   <text></text>
 </specificfeedback>
 <questionnote format="moodle_auto_format">
-<text><![CDATA[<p>Order: {@ord@}</p>]]></text>
+<text><![CDATA[<p>Order: {@maplist(first,ta)@}</p>]]></text>
 </questionnote>
 <penalty>0</penalty>
 <input>
