@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="stack">
+<name>
+<text>Q01 decentralized experimentation benefit</text>
+</name>
+<questiontext format="html">
+<text><![CDATA[<p>What is a key benefit of decentralized experimentation?</p>
+[[input:ans1]] [[validation:ans1]] [[feedback:prt_ans1]]]]></text>
+</questiontext>
+<questionvariables>
+<text>ta0: [[1,false,"Reduces variability"],[2,true,"Captures real-world diversity"],[3,false,"Eliminates farmer involvement"]];
+ta1: random_permutation(ta0);
+ca: first(mcq_correct(ta1));
+inc: mcq_incorrect(ta0);
+inc1: inc[1];
+inc2: inc[2];
+ord: maplist(first,ta1);</text>
+</questionvariables>
+<generalfeedback format="html">
+<text><![CDATA[<p>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</p>]]></text>
+</generalfeedback>
+<specificfeedback format="html">
+  <text></text>
+</specificfeedback>
+<questionnote format="moodle_auto_format">
+<text><![CDATA[<p>Order: {@ord@}</p>]]></text>
+</questionnote>
+<penalty>0</penalty>
+<input>
+<name>ans1</name>
+<type>radio</type>
+<tans>ta1</tans>
+<showvalidation>0</showvalidation>
+<mustverify>0</mustverify>
+<boxsize>15</boxsize>
+<strictsyntax>1</strictsyntax>
+<insertstars>0</insertstars>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<forbidwords></forbidwords>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<options></options>
+</input>
+<prt>
+  <name>prt_ans1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>Is the correct option selected?</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>ca</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-1-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Correct.</p><p>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ans1-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>Option 1 chosen (reduces variability)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>inc1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Not quite: decentralized trials capture variability rather than reduce it.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>2</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ans1-2-F</falseanswernote>
+  </node>
+  <node>
+    <name>2</name>
+    <description>Option 3 chosen (eliminates farmer involvement)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>inc2</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-3-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Not quite: farmers are central to decentralized trials.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt_ans1-3-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>Not quite. Think about what running trials on many farms, in different environments and with different farmers brings to the results.</p>]]></text>
+    </falsefeedback>
+  </node>
+</prt>
+<qtest>
+  <testcase>1</testcase>
+  <description>The model answers</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#first(mcq_correct(ta1))#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>2</testcase>
+  <description>Correct option</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ca#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>3</testcase>
+  <description>A wrong option</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#inc1#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-2-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>4</testcase>
+  <description>ans1 = inc2 (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#inc2#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-3-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<deployedseed>1</deployedseed>
+</question>
+</quiz>
