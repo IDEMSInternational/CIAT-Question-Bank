@@ -18,7 +18,7 @@ inc2: inc[2];
 ord: maplist(first,ta1);</text>
 </questionvariables>
 <generalfeedback format="html">
-<text>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</text>
+<text><![CDATA[<span>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</span>]]></text>
 </generalfeedback>
 <specificfeedback format="html">
   <text></text>
