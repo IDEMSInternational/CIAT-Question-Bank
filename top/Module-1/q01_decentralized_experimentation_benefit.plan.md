@@ -1,21 +1,17 @@
-GOAL: Recall: the student recognises that the key benefit of decentralized experimentation is that it captures real-world diversity. Question 1 of 20 for Module 1 (Key concepts in agricultural experimentation); it is the template for the other 19 (single-correct multiple choice, options, correct answer, "Why" feedback).
+GOAL (non-negotiable): Recall: the student recognises that the key benefit of decentralized experimentation is that it captures real-world diversity. Question 1 of 20 for Module 1; template for the other 19. This edit brings the question back to the uploaded specification: nothing beyond what it specifies.
 
-DESCRIPTION: One part. A radio input with three options (no "Not answered" choice). The student picks one option.
+STRUCTURE (non-negotiable): Single part. Text: "What is a key benefit of decentralized experimentation?" One radio input (no "Not answered" choice), three options: "Reduces variability", "Captures real-world diversity" (correct), "Eliminates farmer involvement". Worked solution = the specification's "Why" text: "Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it."
 
-STRUCTURE: Single part. Question text: "What is a key benefit of decentralized experimentation?" Options are a list [[1,false,"Reduces variability"],[2,true,"Captures real-world diversity"],[3,false,"Eliminates farmer involvement"]]. Each id is a fixed key; the label is the display text. Option 2 is correct.
+RANDOMIZATION (negotiable): CHANGE (my assumption, to confirm): options are NOT shuffled, in the order of the specification (A Reduces variability, B Captures real-world diversity, C Eliminates farmer involvement), because the specification states "Correct answer: B". Nothing varies. If shuffling is wanted, the worked solution would show the correct letter dynamically.
 
-RANDOMIZATION: The option list is shuffled on each attempt, each id staying with its label. The shuffled order is in the question note. Nothing else varies.
+ANSWER TESTS (negotiable): One check: the selected option equals the correct option (taken from the option list, not hard-coded). Full marks if correct, 0 otherwise. Variables used only by this check (e.g. the correct option) move out of the question variables into the feedback variables; the question variables keep only what the input and the question text need (the option list). Remove the unused wrong-option variables (inc1, inc2, ord).
 
-ANSWER TESTS: The selected id is compared with the correct id from mcq_correct (not hard-coded). Full marks for the correct option, 0 for any other. Show validation is off.
+FEEDBACK (negotiable): CHANGE: remove all feedback from the response tree, for wrong and right answers alike: no text for "Reduces variability", none for "Eliminates farmer involvement", no fallback text. Silent marks: allowed (the specification asks for none). The only feedback is the worked solution containing the "Correct answer: B" line and the "Why" text from the specification (inline span wrapper kept). Comments in the question variables and feedback variables: minimal, one short line at most per block.
 
-FEEDBACK:
-- Correct: no feedback in the response tree; the Why text appears only in the general feedback (worked solution).
-- Option 1 (Reduces variability), score 0: decentralized trials capture variability rather than reduce it.
-- Option 3 (Eliminates farmer involvement), score 0: farmers are central to decentralized trials.
-- Worked solution: "Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it."
+PRT/QTEST SUGGESTIONS: Correct option scores 1; each of the two wrong options scores 0 with no feedback text.
 
-IMPLEMENTATION NOTES: The worked solution is wrapped in an inline span to avoid a line break seen in Moodle; whether this removed the break was not confirmed. The last false branch of the response tree (node 2) is unreachable with three options and acts only as a fallback.
+REFERENCE POINTERS (optional):
+Authoring/Inputs/Multiple_choice_input.md
+Authoring/Potential_response_trees.md
 
-KEYWORDS: decentralized experimentation, agricultural experimentation, on-farm trials, multiple choice, recall, agricultural research methods
-
-QUALITY: 4, simple and working, a reusable template; the worked-solution line break in Moodle is unconfirmed.
+ADDITIONAL LANGUAGES (optional): (none)
