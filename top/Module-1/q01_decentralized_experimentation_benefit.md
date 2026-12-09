@@ -204,3 +204,16 @@ FEEDBACK (negotiable): Nothing in the response tree for any answer, right or wro
 PRT/QTEST SUGGESTIONS: Update the existing tests to the single-node tree: the correct option scores 1, each wrong option scores 0 with no feedback. Remove tests that reference removed variables or nodes.
 ```
 
+## Entry 14 — author · build round 1 (2026-12-09T13:40:08)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, Authoring/Variables.md, Authoring/Potential_response_trees.md, STACK_question_admin/Testing.md, Authoring/Question_note.md
+Deviations reported: - STRUCTURE (non-negotiable): the labels A, B, C are shown as prefixes on the option labels (ids unchanged). The worked solution has to name a letter, and the student needs to see the letters for that to mean anything.
+- The input's default option lines are dropped as redundant. SHOWVALIDATION, MUSTVERIFY and OPTIONS are kept.
+- I did not check the uploaded specification.
+```
+
