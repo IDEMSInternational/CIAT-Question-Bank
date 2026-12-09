@@ -150,3 +150,12 @@ Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, Authoring/
 Deviations reported: Section FEEDBACK (negotiable). I can't set the text format or the CDATA wrapping from these fields. Instead I wrapped the general feedback in an inline `<span>` with no whitespace or newline around the text. If the break persists, it comes from the assembler or Moodle format, which I can't change here.
 ```
 
+## Entry 10 — planner · review (2026-12-09T12:54:42)
+
+**Reference files fetched:**
+- (none)
+
+```text
+Review decision: APPROVE (keep_draft=True, plan_changed=False)
+```
+
