@@ -18,7 +18,7 @@ inc2: inc[2];
 ord: maplist(first,ta1);</text>
 </questionvariables>
 <generalfeedback format="html">
-<text><![CDATA[<p>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</p>]]></text>
+<text>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</text>
 </generalfeedback>
 <specificfeedback format="html">
   <text></text>
@@ -78,7 +78,7 @@ ord: maplist(first,ta1);</text>
     <truenextnode>-1</truenextnode>
     <trueanswernote>prt_ans1-2-T</trueanswernote>
     <truefeedback format="html">
-      <text><![CDATA[<p>Not quite: decentralized trials capture variability rather than reduce it.</p>]]></text>
+      <text>Not quite: decentralized trials capture variability rather than reduce it.</text>
     </truefeedback>
     <falsenextnode>2</falsenextnode>
     <falsescoremode>=</falsescoremode>
@@ -97,14 +97,14 @@ ord: maplist(first,ta1);</text>
     <truenextnode>-1</truenextnode>
     <trueanswernote>prt_ans1-3-T</trueanswernote>
     <truefeedback format="html">
-      <text><![CDATA[<p>Not quite: farmers are central to decentralized trials.</p>]]></text>
+      <text>Not quite: farmers are central to decentralized trials.</text>
     </truefeedback>
     <falsescoremode>=</falsescoremode>
     <falsescore>0</falsescore>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt_ans1-3-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Not quite. Think about what running trials on many farms, in different environments and with different farmers brings to the results.</p>]]></text>
+      <text>Not quite. Think about what running trials on many farms, in different environments and with different farmers brings to the results.</text>
     </falsefeedback>
   </node>
 </prt>

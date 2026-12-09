@@ -119,3 +119,13 @@ Review decision: REJECT (keep_draft=True, plan_changed=False)
 Feedback to Author: The teacher sees an unwanted line break in the general feedback (worked solution). Write the Why text as plain inline text with no <p> wrapper and no newline or <br> before or after it: "Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it." Do the same for the wrong-option feedback in the response tree (no <p> wrapper), so it does not add paragraph spacing either. Keep everything else as is.
 ```
 
+## Entry 7 — author · build round 3 (2026-12-09T12:51:09)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, Authoring/Potential_response_trees.md, Authoring/Question_blocks/Static_blocks.md
+```
+
