@@ -1,4 +1,4 @@
-# Metadata — Module 1/q01_decentralized_experimentation_benefit.xml
+# Metadata — Module-1/q01_decentralized_experimentation_benefit.xml
 
 Running record of every agent (and user) action on this question that
 isn't the XML itself: the reasoning, findings, improvement notes, and
