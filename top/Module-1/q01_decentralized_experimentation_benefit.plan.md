@@ -1,21 +1,17 @@
-GOAL: Recall: the student recognises that the key benefit of decentralized experimentation is that it captures real-world diversity. Question 1 of 20 for Module 1 (Key concepts in agricultural experimentation); it is the template for the other 19 (single-correct multiple choice, options, correct answer, "Why" feedback).
+GOAL: Recall: the student recognises that the key benefit of decentralized experimentation is that it captures real-world diversity. Question 1 of 20 for Module 1; template for the other 19.
 
-DESCRIPTION: One part. A radio input with three options (no "Not answered" choice). The student picks one option.
+DESCRIPTION: One part. A radio input with three options labelled A, B, C, shown in shuffled order. No "Not answered" choice; validation display off.
 
-STRUCTURE: Single part. Question text: "What is a key benefit of decentralized experimentation?" Options are a list [[1,false,"Reduces variability"],[2,true,"Captures real-world diversity"],[3,false,"Eliminates farmer involvement"]]. Each id is a fixed key; the label is the display text. Option 2 is correct.
+STRUCTURE: Single part. Text: "What is a key benefit of decentralized experimentation?" Options (id, correct, label): [1,false,"Reduces variability"], [2,true,"Captures real-world diversity"], [3,false,"Eliminates farmer involvement"]. Letters A, B, C are prefixed to the labels by on-screen position.
 
-RANDOMIZATION: The option list is shuffled on each attempt, each id staying with its label. The shuffled order is in the question note. Nothing else varies.
+RANDOMIZATION: The option list is shuffled on each attempt, each id staying with its label. Nothing else varies. The question note lists the shuffled order of ids.
 
-ANSWER TESTS: The selected id is compared with the correct id from mcq_correct (not hard-coded). Full marks for the correct option, 0 for any other. Show validation is off.
+ANSWER TESTS: One check: the selected id equals the correct id taken from the option list. Score 1 for the correct option, 0 otherwise.
 
-FEEDBACK:
-- Correct: no feedback in the response tree; the Why text appears only in the general feedback (worked solution).
-- Option 1 (Reduces variability), score 0: decentralized trials capture variability rather than reduce it.
-- Option 3 (Eliminates farmer involvement), score 0: farmers are central to decentralized trials.
-- Worked solution: "Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it."
+FEEDBACK: No per-answer feedback (silent marks allowed). Worked solution: "Correct answer: <letter>" then "Why: Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it."
 
-IMPLEMENTATION NOTES: The worked solution is wrapped in an inline span to avoid a line break seen in Moodle; whether this removed the break was not confirmed. The last false branch of the response tree (node 2) is unreachable with three options and acts only as a fallback.
+IMPLEMENTATION NOTES: The letters are built into the option labels so the worked solution can name the correct letter. The question variables hold the shuffle, the display list and the letter; the correct id is computed in the response tree's feedback variables. The uploaded specification was not re-checked by the Author.
 
-KEYWORDS: decentralized experimentation, agricultural experimentation, on-farm trials, multiple choice, recall, agricultural research methods
+KEYWORDS: decentralized experimentation, multiple choice, recall, agricultural field trials, Module 1
 
-QUALITY: 4, simple and working, a reusable template; the worked-solution line break in Moodle is unconfirmed.
+QUALITY: 5: simple, works, matches the plan.
