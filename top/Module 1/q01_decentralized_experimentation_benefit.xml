@@ -43,7 +43,7 @@ ord: maplist(first,ta1);</text>
 <forbidfloat>1</forbidfloat>
 <requirelowestterms>0</requirelowestterms>
 <checkanswertype>0</checkanswertype>
-<options></options>
+<options>nonotanswered</options>
 </input>
 <prt>
   <name>prt_ans1</name>
@@ -61,9 +61,6 @@ ord: maplist(first,ta1);</text>
     <truescore>1</truescore>
     <truenextnode>-1</truenextnode>
     <trueanswernote>prt_ans1-1-T</trueanswernote>
-    <truefeedback format="html">
-      <text><![CDATA[<p>Correct.</p><p>Decentralized trials run across many farms, environments and farmers. They capture the diversity of real farming conditions instead of reducing it.</p>]]></text>
-    </truefeedback>
     <falsenextnode>1</falsenextnode>
     <falsescoremode>=</falsescoremode>
     <falsescore>0</falsescore>
@@ -169,5 +166,33 @@ ord: maplist(first,ta1);</text>
 </qtest>
 
 <deployedseed>1</deployedseed>
+<qtest>
+  <testcase>5</testcase>
+  <description>ans1: its first wrong option (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#first(mcq_incorrect(ta1))#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-3-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>6</testcase>
+  <description>ans1: its last wrong option (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#last(mcq_incorrect(ta1))#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-2-T</expectedanswernote>
+  </expected>
+</qtest>
 </question>
 </quiz>
